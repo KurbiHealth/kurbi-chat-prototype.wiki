@@ -22,7 +22,7 @@ URL: _POST_ http://chat.gokurbi.com/chatbox/
 
 HOST: server 'chat1' on DigitalOcean
 
-Docs: 
+[Docs](https://github.com/KurbiHealth/kurbi-chat-prototype/wiki/Customization-Form-Endpoint)
 
 **Initiate chat conversation through SocketIO**
 
