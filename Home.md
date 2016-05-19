@@ -19,7 +19,6 @@ HOST: Stamplay CodeBlock
 **Receive the customization form, compile to Stamplay, return snippet**
 
 * URL: _POST_ http://chat.gokurbi.com/chatbox/
-
 * HOST: server 'chat1' on DigitalOcean
 
 * [Docs](https://github.com/KurbiHealth/kurbi-chat-prototype/wiki/Customization-Form-Endpoint)
