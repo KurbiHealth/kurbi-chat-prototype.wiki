@@ -22,6 +22,8 @@ URL: _POST_ http://chat.gokurbi.com/chatbox/
 
 HOST: server 'chat1' on DigitalOcean
 
+Docs: 
+
 **Initiate chat conversation through SocketIO**
 
 URL: _POST_ http://chat.gokurbi.com/chat
