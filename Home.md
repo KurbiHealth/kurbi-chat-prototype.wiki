@@ -11,12 +11,17 @@ There are 2 apps and 2 server endpoints:
 ## ENDPOINTS
 
 **Load chat box into a provider's web page**
+
 URL: _GET_ http://kurbi.stamplay.com/????????
+
 HOST: Stamplay CodeBlock
 
 **Receive the customization form, compile to Stamplay, return snippet**
+
 URL: _POST_ http://chat.gokurbi.com/chatbox/
+
 HOST: server 'chat1' on DigitalOcean
 
 **Initiate chat conversation through SocketIO**
+
 URL: _POST_ http://chat.gokurbi.com/chat
