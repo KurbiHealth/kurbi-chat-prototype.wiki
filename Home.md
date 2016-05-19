@@ -1,6 +1,6 @@
 Welcome to the kurbi-chat-prototype wiki!
 
-There are 2 apps and 2 server endpoints:
+There are 2 apps and 3 server endpoints:
 
 ## APPS
 
@@ -21,7 +21,7 @@ There are 2 apps and 2 server endpoints:
 * HOST: server 'chat1' on DigitalOcean
 * [Docs](https://github.com/KurbiHealth/kurbi-chat-prototype/wiki/Customization-Form-Endpoint)
 
-**Initiate chat conversation through SocketIO**
+**Initiate chat conversation through SocketIO (COMING)**
 
 * URL: _POST_ http://chat.gokurbi.com/chat
 * HOST: server 'chat1' on DigitalOcean
